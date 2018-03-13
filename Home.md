@@ -1,0 +1,1 @@
+Welcome to the homematic_stromverbrauch_protokollieren wiki!
