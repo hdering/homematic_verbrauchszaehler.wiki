@@ -1,6 +1,6 @@
 Inspiriert durch http://forum.iobroker.net/viewtopic.php?f=21&t=2262&sid=92d04ba1222eeb6a78674eb16637c5c2&start=100
 
-Skript dient zur Ermittlung des Stromverbrauchs von Homematicgeräten als auch Sonoff oder TP-Link.
+Skript dient zur Ermittlung des Stromverbrauchs von Homematicgeräten, Sonoff, TP-Link oder anderen Datenpunkten.
 
 Zählerstände werden gespeichert jeweils
 * jeden Tag
@@ -19,7 +19,7 @@ Die Stromkosten (Verbrauch * Preis) werden ebenso
 
 genullt und bis dahin durch die Berechnung (der Differenz des aktuellen Zählerstandes - Zählerstand Beginn des Zeitraums) * Strompreis ermittelt. 
 
-Ab Version 1.0.7 wird bei einem Tages/Wochen/Monats/...-wechsel der "alte" Wert in einer zusätzlichen Variable abgespeichert und entsprechend durchrotiert.
+Ab Version 1.0.7 wird bei einem Tages/Wochen/Monats/...-wechsel der "alte" Wert in einer zusätzlichen Variable abgespeichert und entsprechend durchrotiert:
 * Strom.Küche.Kühlschrank.Kosten.Tag (aktueller Wert)
 * Strom.Küche.Kühlschrank.Kosten._Tag.Tag_1 (Wert vor einem Tag)
 * Strom.Küche.Kühlschrank.Kosten._Tag.Tag_2 (Wert vor zwei Tagen)
